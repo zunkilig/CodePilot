@@ -12,3 +12,7 @@ output/
 *.sqlite*
 .env.*
 !.env.example
+
+# JetBrains IDE local metadata
+.idea/
+*.iml
